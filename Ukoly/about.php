@@ -1,5 +1,5 @@
 <?php
-echo "cus čávo";
+echo "Čus Kubo";
 
 
 
